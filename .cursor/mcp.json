@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "haven-cost-tag-check": {
+      "type": "stdio",
+      "command": "${workspaceFolder}/.venv/bin/python",
+      "args": ["-m", "mcp_server.server"],
+      "env": {
+        "HAVEN_PLAN_ROOT": "${workspaceFolder}"
+      }
+    }
+  }
+}

@@ -37,6 +37,18 @@ pip install -r requirements.txt
 python -m pytest
 ```
 
+## Local MCP setup
+
+The project-local `.cursor/mcp.json` configures the `haven-cost-tag-check` stdio server. After
+creating `.venv` and installing `requirements.txt` as above, reload the Cursor window and approve
+the project MCP server if prompted. Cursor starts and stops the server on demand; no port or
+separate daemon is required.
+
+The server exposes one tool, `check_plan`. Give it a plan path relative to the repository, such as
+`fixtures/plan.json`. It returns the resource addresses missing a non-blank
+`landlord_account_id`. For safety, the configured server can read plan files only inside this
+workspace.
+
 For B0, the commands `scripts/verify_b0.sh` runs, one at a time:
 
 ```bash
